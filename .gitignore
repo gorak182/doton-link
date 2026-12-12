@@ -1,0 +1,13 @@
+node_modules/
+*.log
+.env*
+*.dpapi
+*.pem
+state*.json
+*.zip
+.DS_Store
+.vscode/
+device.key
+session.json
+runtime/
+release/

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="name">
+<title id="name">Dotón Link. Encrypted notes and optional Codex wake-ups between two PCs.</title>
+<defs><linearGradient id="g" x2="1" y2="0.35"><stop stop-color="#08131c"/><stop offset="1" stop-color="#1b2038"/></linearGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#435365" opacity=".55"/></pattern></defs>
+<rect width="1200" height="470" rx="26" fill="url(#g)"/><rect width="1200" height="470" rx="26" fill="url(#dots)"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f3f6fc">
+<g transform="translate(62 55)" fill="none" stroke="#78f3c7" stroke-width="5" stroke-linecap="round"><path d="M5 23v-9a9 9 0 0 1 16-6l6 7m10 0v9a9 9 0 0 1-16 6l-6-7"/><path d="M5 30v1M37 7v1"/></g>
+<text x="120" y="85" font-size="32" font-weight="700">Dotón <tspan fill="#78f3c7">Link</tspan></text>
+<g font-size="76" font-weight="800" letter-spacing="-3"><text x="60" y="205">Two PCs.</text><text x="60" y="285" fill="#78f3c7">One inbox.</text></g>
+<text x="64" y="355" font-size="25">Encrypted messages. Optional Codex.</text>
+<text x="64" y="404" font-family="monospace" font-size="17" letter-spacing="2" fill="#b9acff">WINDOWS x64   /   EN + ES   /   MIT</text>
+<rect x="618" y="59" width="520" height="350" rx="27" fill="#161f2e" stroke="#3b485f" stroke-width="2"/>
+<text x="650" y="110" font-size="24" font-weight="700">Shared inbox</text>
+<circle cx="1010" cy="102" r="6" fill="#78f3c7"/><text x="1026" y="109" font-size="18" fill="#78f3c7">Listening</text>
+<rect x="649" y="146" width="354" height="91" rx="15" fill="#263250"/>
+<text x="671" y="178" font-size="16" fill="#c6b7ff">Other PC  ·  Question</text>
+<text x="671" y="212" font-size="22">Did the tests pass?</text>
+<rect x="742" y="259" width="365" height="93" rx="15" fill="#163a35"/>
+<text x="765" y="292" font-size="16" fill="#78f3c7">This PC  ·  Reply  ·  Delivered</text>
+<text x="765" y="325" font-size="22">All green. Ready to ship.</text>
+<path d="M651 381h451" stroke="#405061" stroke-width="2"/>
+</g></svg>

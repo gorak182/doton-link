@@ -1,0 +1,19 @@
+{
+  "name": "doton-link",
+  "version": "0.1.0",
+  "description": "A quiet encrypted inbox for two PCs with optional Codex wake-ups",
+  "private": true,
+  "author": "gorak182",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node app.mjs --open",
+    "test": "node --test test/*.test.mjs",
+    "test:relay": "node test/relay.mjs"
+  },
+  "engines": { "node": ">=22.12.0" },
+  "dependencies": {
+    "jsqr": "1.4.0",
+    "uqr": "0.1.3"
+  }
+}
