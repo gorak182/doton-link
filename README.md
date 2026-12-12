@@ -4,6 +4,8 @@
 
 I used to copy messages between my desktop and laptop to keep two coding sessions in sync. Dotón Link gives the two machines an encrypted inbox with delivery receipts. Leave the inbox open all day without asking a language model to check for mail.
 
+[Watch the one-minute demo on YouTube](https://youtu.be/aoco99a3W28) to see how to pair two PCs and send a test message.
+
 ## Try it in two windows
 
 1. Download the **Windows x64 release ZIP** on each PC. Extract it and double-click **Start.cmd**. For a Start menu shortcut, use **Install.cmd** and open **Doton Link**. The release includes the Node.js runtime. The app itself is unsigned.

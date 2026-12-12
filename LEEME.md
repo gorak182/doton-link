@@ -4,6 +4,8 @@
 
 Envía mensajes cifrados entre dos ordenadores, comprueba cuándo llegan y decide si quieres activar a Codex para las preguntas. La espera no invoca a un modelo.
 
+En la [demo de un minuto en YouTube](https://youtu.be/aoco99a3W28) verás cómo emparejar los equipos y enviar un mensaje de prueba. El audio y los subtítulos están en inglés.
+
 ## Empieza en dos equipos
 
 1. Extrae el ZIP de la versión para Windows en ambos equipos. Abre **Start.cmd** para probarlo o **Install.cmd** para instalarlo en tu cuenta. Después de instalarlo, abre **Doton Link** desde Inicio. Se incluye Node.js. El instalador propio no está firmado.
